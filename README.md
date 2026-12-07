@@ -32,16 +32,15 @@ The COQM ontology models key quality management concepts:
 - Objective  
 - Risk  
 - PerformanceIndicator  
-- Resource  
+- Resource
+- Time
+- Quality Artefact
 
 It is aligned with the DOLCE foundational ontology to ensure semantic rigor.
 
-### 🔹 Ontology Taxonomy
-<img width="2019" height="1171" alt="image" src="https://github.com/user-attachments/assets/77325422-2146-439d-8ce7-e5e822b66974" />
-
-
 ### 🔹 Object Properties Example
-<img width="1359" height="602" alt="image" src="https://github.com/user-attachments/assets/bdd4bde6-26d8-4249-b9b1-cf48441b5434" />
+<img width="1348" height="633" alt="image" src="https://github.com/user-attachments/assets/7b248890-e4f9-43ec-a404-a6b9f7d92f82" />
+
 
 ## 3. Backend (Spring Boot + Apache Jena)
 
@@ -67,19 +66,3 @@ The Angular interface allows:
 ### 🔹 Dashboard Interface
 <img width="1323" height="606" alt="image" src="https://github.com/user-attachments/assets/a5a37679-78fa-4bcf-944f-1991a5b32dc5" />
 
-## 5. SPARQL Queries (Competency Questions)
-
-The ontology is validated using competency questions:
-
-- CQ1: Quality objectives of a process  
-- CQ2: Performance indicators  
-- CQ3: Risks affecting processes  
-- CQ4: Required resources  
-
-### 🔹 Example Query
-
-```sparql
-SELECT ?process ?objective
-WHERE {
-  ?process :hasObjective ?objective .
-}
